@@ -20,8 +20,8 @@ main:
   - title: "Portfolio"
     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
+  - title: "Blog"
+    url: https://jaered914.github.io/blog/
     
   - title: "CV"
     url: /cv/
