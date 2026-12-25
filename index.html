@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jaehong Park · JaeRED914</title>
+  <meta name="description" content="동국대학교 AiR Lab에서 3D Reconstruction과 SLAM을 공부하는 Jaehong Park의 연구 관심 분야와 기술 블로그입니다.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { if (localStorage.getItem('jp-theme') === 'dark') document.documentElement.classList.add('dark') } catch {}
+  </script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <header>
+    <a class="logo" href="#/about"><img src="mark.svg" alt="" width="31">JaeRED914</a>
+    <nav aria-label="주 메뉴">
+      <a href="#/about">About</a>
+      <a href="#/profile">Profile</a>
+      <a href="#/news">News</a>
+      <a href="#/publications">Publications</a>
+      <a href="#/posts">Recent Posts</a>
+      <a target="_blank" rel="noopener" href="https://jaered914.github.io/blog/">Blog <svg><use href="#out"/></svg></a>
+    </nav>
+    <button type="button" aria-label="다크 모드" id="theme">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 14a9.5 9.5 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+    </button>
+  </header>
+  <main class="overview" tabindex="-1">
+    <div id="about">
+      <section class="hero" aria-labelledby="name">
+        <div>
+          <div class="hello">Hello, world!<span></span></div>
+          <h1 id="name">Jaehong Park<span>.</span></h1>
+          <p>동국대학교 컴퓨터AI학부에서 공부하고 있습니다.<br>AiR Lab 학부연구생으로 <strong>3D Vision</strong>을 연구합니다.<br>읽은 논문과 공부한 내용을 <a class="inline" target="_blank" rel="noopener" href="https://jaered914.github.io/blog/">블로그<svg aria-hidden="true"><use href="#out"/></svg></a>에 정리하고 있습니다.</p>
+          <div class="links">
+            <a href="https://github.com/JaeRED914"><svg viewBox="0 0 16 16" style="fill:currentColor;stroke:none"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.39v-1.49c-2.23.49-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.08-1.88 3.75-3.66 3.95.29.25.54.74.54 1.49v2.2c0 .22.14.46.55.39A8 8 0 0 0 8 0Z"/></svg>GitHub</a>
+            <a href="mailto:devilgo04@gmail.com"><svg><use href="#mail"/></svg>Email</a>
+          </div>
+        </div>
+        <img src="desk.png" width="1536" height="1024" alt="웃는 복고풍 컴퓨터와 옆에서 잠든 주황색 고양이">
+      </section>
+      <section class="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title">Research Interests</h2>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm-9 5 9 5 9-5m-9 5v10"/></svg>
+            3D Reconstruction
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M8 5h9a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h9"/></svg>
+            SLAM
+          </li>
+        </ul>
+      </section>
+    </div>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <h3>동국대학교</h3>
+      <p>컴퓨터AI학부 학사과정 · 서울</p>
+    </section>
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title">News</h2>
+      <ul>
+        <li><span>2026 겨울</span><p><strong>AiR Lab</strong>에 학부연구생으로 합류했습니다.</p></li>
+      </ul>
+    </section>
+    <section id="publications" aria-labelledby="papers-title">
+      <h2 id="papers-title">Publications</h2>
+      <!-- 논문이 나오면 아래 안내 문구를 논문 제목, 저자, 학회, 연도, 원문 링크 목록으로 교체합니다. -->
+      <p>발표한 논문은 이곳에 업데이트할 예정입니다. 읽은 논문의 리뷰는 <a class="inline" target="_blank" rel="noopener" href="https://jaered914.github.io/blog/">블로그<svg aria-hidden="true"><use href="#out"/></svg></a>에서 볼 수 있습니다.</p>
+    </section>
+    <section id="posts" aria-labelledby="posts-title">
+      <div class="heading">
+        <h2 id="posts-title">Recent Posts</h2>
+        <a target="_blank" rel="noopener" href="https://jaered914.github.io/blog/">Blog <svg><use href="#out"/></svg></a>
+      </div>
+      <ul id="post-list">
+        <li><a target="_blank" rel="noopener" href="https://jaered914.github.io/blog/%F0%9F%93%9A-study-notes/computer-vision/3d-vision/%5Bcs231a%5D-1_camera_models-"><span>CS231A · Camera Models</span><small>2026-11-28</small><svg aria-hidden="true"><use href="#out"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://jaered914.github.io/blog/%F0%9F%93%9A-study-notes/mathematics/linear-algebra/1.-%EB%B2%A1%ED%84%B0%EA%B3%B5%EA%B0%84,-%EB%B6%80%EB%B6%84%EA%B3%B5%EA%B0%84"><span>선형대수 · 벡터공간, 부분공간</span><small>2026-11-27</small><svg aria-hidden="true"><use href="#out"/></svg></a></li>
+      </ul>
+    </section>
+    <section id="profile" aria-labelledby="profile-title" hidden>
+      <h2 id="profile-title">Profile</h2>
+      <div class="profile-layout">
+        <div class="portrait">
+          <img src="mark.svg" alt="" width="72">
+        </div>
+        <div class="profile-info">
+          <h3>Jaehong Park</h3>
+          <p class="role">동국대학교 컴퓨터AI학부 · AiR Lab 학부연구생</p>
+          <p>여러 장의 사진으로 공간의 형태를 복원하고, 카메라의 위치를 추정하면서 주변 지도를 만드는 방법에 관심이 있습니다. 읽은 논문과 공부한 내용은 <a class="inline" href="https://jaered914.github.io/blog/" target="_blank" rel="noopener">블로그</a>에 정리합니다.</p>
+          <dl>
+            <dt>Research</dt><dd>3D Reconstruction · SLAM</dd>
+            <dt>Location</dt><dd>서울, 대한민국</dd>
+            <dt>Email</dt><dd><a href="mailto:devilgo04@gmail.com">devilgo04@gmail.com</a></dd>
+            <dt>GitHub</dt><dd><a href="https://github.com/JaeRED914">JaeRED914 <svg aria-hidden="true"><use href="#out"/></svg></a></dd>
+          </dl>
+          <a id="cv" download="Jaehong-Park-CV.pdf" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>
+            CV 다운로드 <small>PDF</small>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© Jaehong Park<button type="button" id="to-top" aria-label="맨 위로"><svg viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></button></footer>
+  <script>
+    const main = document.querySelector('main')
+    const pages = Array.from(main.children)
+    const menu = document.querySelectorAll('nav a[href^="#/"]')
+    const homeTitle = document.title
+
+    // Place profile.jpg and cv.pdf next to index.html when available.
+    async function loadProfileFiles() {
+      const photo = new Image()
+      photo.alt = 'Jaehong Park'
+      photo.onload = () => {
+        photo.className = 'photo'
+        document.querySelector('.portrait').replaceChildren(photo)
+      }
+      photo.src = 'profile.jpg'
+
+      // file:// previews cannot check HTTP headers. Only show a verified PDF link.
+      if (!location.protocol.startsWith('http')) return
+      try {
+        const response = await fetch('cv.pdf', {method:'HEAD'})
+        if (response.ok && response.headers.get('content-type')?.startsWith('application/pdf')) {
+          const link = document.querySelector('#cv')
+          link.href = 'cv.pdf'
+          link.hidden = false
+        }
+      } catch {
+        // Keep the CV hidden while offline.
+      }
+    }
+
+    let profileLoaded = false
+    function showPage(event) {
+      const route = location.hash.slice(1).replace(/^\//, '')
+      const current = pages.find(page => page.id === route) || pages[0]
+      const overview = current.id === 'about'
+      main.classList.toggle('overview', overview)
+      for (const page of pages) {
+        page.hidden = overview ? page.id === 'profile' : page !== current
+      }
+      if (current.id === 'profile' && !profileLoaded) {
+        profileLoaded = true
+        loadProfileFiles()
+      }
+      for (const link of menu) {
+        if (link.hash === '#/' + current.id) link.setAttribute('aria-current', 'page')
+        else link.removeAttribute('aria-current')
+      }
+      document.title = overview ? homeTitle
+        : current.querySelector('h2').textContent + ' · Jaehong Park'
+      if (event) main.focus({preventScroll:true})
+      window.scrollTo(0, 0)
+    }
+    window.addEventListener('hashchange', showPage)
+    showPage()
+    document.querySelector('#to-top').onclick = () => window.scrollTo(0, 0)
+
+    const theme = document.querySelector('#theme')
+    const root = document.documentElement
+    function updateTheme() {
+      theme.setAttribute('aria-pressed', root.classList.contains('dark'))
+    }
+    updateTheme()
+    theme.onclick = () => {
+      const dark = root.classList.toggle('dark')
+      updateTheme()
+      try { localStorage.setItem('jp-theme', dark ? 'dark' : 'light') } catch {}
+    }
+
+    // Quartz gives folder notes dates too. Only keep individual Markdown articles.
+    function selectPosts(entries, urls, blog) {
+      const posts = new Map()
+      for (const item of urls) {
+        const href = item.querySelector('loc')?.textContent.trim()
+        if (!href?.startsWith(blog)) continue
+        const url = new URL(href)
+        if (!url.href.startsWith(blog) || url.search || url.hash) continue
+        const slug = decodeURIComponent(url.href.slice(blog.length)).normalize('NFC')
+        if (!slug || slug.endsWith('/') || /(^|\/)_?index(\.html)?$/i.test(slug)) continue
+        const entry = entries[slug]
+        const path = entry?.filePath?.replaceAll('\\', '/').normalize('NFC')
+        if (!path || !/\.md$/i.test(path) || /(^|\/)(_?index|readme|test)\.md$/i.test(path)) continue
+        const parts = path.toLowerCase().split('/')
+        const name = parts.pop().slice(0, -3)
+        if (name === parts.at(-1) || !entry.title?.trim() || /^test$/i.test(entry.title.trim())) continue
+        const date = Date.parse(item.querySelector('lastmod')?.textContent)
+        if (Number.isFinite(date) && !posts.has(path)) {
+          posts.set(path, {href:url.href, title:entry.title, date})
+        }
+      }
+      return [...posts.values()].sort((a,b) => b.date - a.date).slice(0,3)
+    }
+
+    async function refreshPosts() {
+      const blog = 'https://jaered914.github.io/blog/'
+      const [map, index] = await Promise.all([
+        fetch(blog + 'sitemap.xml'), fetch(blog + 'static/contentIndex.json')
+      ])
+      if (!map.ok || !index.ok) return
+      const xml = new DOMParser().parseFromString(await map.text(), 'application/xml')
+      const entries = await index.json()
+      const posts = selectPosts(entries, xml.getElementsByTagName('url'), blog)
+      if (!posts.length) return
+      const list = document.querySelector('#post-list')
+      const format = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Seoul'})
+      const rows = posts.map(post => {
+        const row = list.firstElementChild.cloneNode(true)
+        row.querySelector('a').href = post.href
+        row.querySelector('span').textContent = post.title
+        row.querySelector('small').textContent = format.format(post.date)
+        return row
+      })
+      list.replaceChildren(...rows)
+    }
+    refreshPosts().catch(() => {
+      // Keep the static links when opening the preview offline or if the blog is unavailable.
+    })
+  </script>
+</body>
+</html>
