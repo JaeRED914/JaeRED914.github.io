@@ -158,7 +158,7 @@ footer button {padding:9px}
 }
 
 .profile-layout {display:grid;grid-template-columns: minmax(180px,28%) 1fr;gap:clamp(32px,5vw,60px);align-items:start;margin-top:38px}
-.portrait {aspect-ratio:4/5;display:grid;place-items:center;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#ff8a4210,#ff8a422b),var(--paper)}
+.portrait {aspect-ratio:413/531;display:grid;place-items:center;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#ff8a4210,#ff8a422b),var(--paper)}
 .portrait .photo {width:100%;height:100%;object-fit:cover;object-position:center 30%;min-height:0;min-width:0}
 .profile-info h3 {font-size:32px;margin:0 0 6px}
 .profile-info .role {color:var(--ink);font-weight:600;margin-bottom:20px}
